@@ -1,0 +1,62 @@
+ body {
+margin: 0;
+font-family: Arial, sans-serif;
+background: #f3f8ff;
+}
+
+header {
+background: #005bbb;
+color: white;
+padding: 30px;
+text-align: center;
+}
+
+nav {
+background: #003f7f;
+padding: 10px;
+text-align: center;
+}
+
+nav a {
+color: white;
+margin: 0 20px;
+text-decoration: none;
+font-weight: bold;
+}
+
+section {
+padding: 40px;
+text-align: center;
+}
+
+.service-box {
+background: white;
+padding: 20px;
+margin: 15px auto;
+width: 80%;
+border-radius: 10px;
+box-shadow: 0 0 10px #d0d0d0;
+}
+
+form input, form select, form button {
+width: 80%;
+padding: 12px;
+margin: 10px 0;
+border-radius: 8px;
+border: 1px solid #aaa;
+}
+
+button {
+background: #005bbb;
+color: white;
+border: none;
+cursor: pointer;
+}
+
+footer {
+background: #003f7f;
+color: white;
+padding: 20px;
+text-align: center;
+}
+
